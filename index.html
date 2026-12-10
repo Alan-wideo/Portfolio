@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alan – Montaż rolek, filmowanie i fotografia</title>
-  <meta name="description" content="Montaż rolek na Instagram, TikToka i Facebooka, podcasty i zdjęcia. Powiat ostrołęcki, Warszawa i współpraca zdalna w całej Polsce.">
+  <title>Alan Wideo | Montaż Reels, TikTok i YouTube Shorts</title>
+  <meta name="description" content="Profesjonalny montaż Reels, TikTok i YouTube Shorts dla firm, marek osobistych i twórców. Stała współpraca zdalna w całej Polsce.">
   <meta name="theme-color" content="#0f0f0f">
 
   <!-- Podgląd linku (Messenger, Instagram, Facebook) -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pl_PL">
-  <meta property="og:title" content="Alan – Montaż rolek, filmowanie i fotografia">
-  <meta property="og:description" content="Dynamiczne rolki, podcasty i zdjęcia dla osób prywatnych i firm.">
+  <meta property="og:title" content="Alan Wideo | Montaż krótkich form wideo">
+  <meta property="og:description" content="Montaż Reels, TikTok i YouTube Shorts dla firm oraz twórców. Zobacz realizacje i zapytaj o stałą współpracę.">
   <meta property="og:image" content="https://alan-wideo.github.io/Portfolio/01.jpg">
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎬%3C/text%3E%3C/svg%3E">
@@ -474,20 +474,194 @@
       .hero-content { animation: none; }
       .reel img, .pod img { transition: none; }
     }
+
+    /* ---------- Ulepszenia układu i czytelności ---------- */
+    :root {
+      --bg: #090a0d;
+      --card: #14161c;
+      --line: #292d38;
+      --text: #f5f6fa;
+      --muted: #a9adba;
+      --violet: #7657ff;
+      --violet-hover: #8b73ff;
+      --violet-text: #b7aaff;
+      --radius: 18px;
+    }
+
+    body {
+      background:
+        radial-gradient(ellipse at 75% 0%, rgba(118,87,255,.10), transparent 34rem),
+        var(--bg);
+    }
+
+    .brand { display: inline-flex; gap: .45rem; align-items: center; }
+    .brand span { color: var(--violet-text); }
+    .nav-links a { font-size: .88rem; }
+    .nav-links a:hover { color: #fff; }
+    header {
+      position: relative;
+      background:
+        linear-gradient(90deg, rgba(7,8,12,.94) 0%, rgba(7,8,12,.76) 48%, rgba(7,8,12,.30) 100%),
+        linear-gradient(to top, var(--bg), transparent 38%),
+        url('01.jpg') center/cover no-repeat;
+    }
+    .hero-content { padding-top: 8rem; padding-bottom: 5rem; }
+    .eyebrow, .kicker, .plan-label {
+      display: block;
+      color: var(--violet-text);
+      font-size: .76rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      margin-bottom: .85rem;
+    }
+    .hero-content h1 { max-width: 13ch; }
+    .hero-content h1 span { color: var(--violet-text); }
+    .hero-content p { max-width: 54ch; }
+    .hero-proof {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .65rem;
+      margin-top: 2.4rem;
+      color: #c4c6d0;
+      font-size: .82rem;
+    }
+    .hero-proof i {
+      width: 4px; height: 4px; border-radius: 50%;
+      background: var(--violet-text);
+    }
+    .btn { border-width: 1px; }
+    .btn-primary { box-shadow: 0 8px 28px rgba(118,87,255,.20); }
+    .section { padding-top: 5.2rem; padding-bottom: 5.2rem; }
+    .section h2 {
+      border: 0;
+      padding: 0;
+      max-width: 22ch;
+      font-size: clamp(1.8rem, 4vw, 2.65rem);
+      letter-spacing: -.035em;
+      line-height: 1.15;
+    }
+    .section-lead { margin: .9rem 0 2rem; max-width: 66ch; }
+    .intro-section {
+      max-width: 900px;
+      padding-top: 6rem;
+      padding-bottom: 3rem;
+    }
+    .intro-section .kicker { margin-bottom: .7rem; }
+    .intro-copy {
+      font-size: 1.2rem;
+      line-height: 1.8;
+      color: #f0efff !important;
+      max-width: 68ch !important;
+      margin-top: 1.3rem;
+    }
+    .about p:not(.kicker) { max-width: 68ch; }
+    .subheading {
+      font-size: 1.1rem;
+      margin: 2rem 0 1rem;
+      color: #f1efff;
+    }
+    .podcast-heading { margin-top: 3rem; }
+    .reel-row { gap: 1.1rem; padding: .2rem .1rem 1.2rem; }
+    .reel { flex-basis: 205px; border: 1px solid var(--line); }
+    .pod { border: 1px solid var(--line); }
+    .reel:hover, .pod:hover { border-color: rgba(177,160,255,.7); }
+    .gallery img {
+      border: 1px solid var(--line);
+      background: var(--card);
+      object-fit: cover;
+      aspect-ratio: 4 / 3;
+    }
+    .offer-card {
+      background: linear-gradient(160deg, #191b24, #111319);
+      border-color: #2b2e3a;
+      border-radius: 20px;
+      padding: 2.1rem 1.7rem 1.7rem;
+    }
+    .offer-card.featured {
+      border-color: var(--violet);
+      box-shadow: 0 14px 50px rgba(118,87,255,.12);
+      transform: translateY(-5px);
+    }
+    .plan-label { font-size: .68rem; margin-bottom: .55rem; }
+    .offer-card h3 { font-size: 1.5rem; }
+    .offer-card .price { font-size: clamp(1.8rem, 4vw, 2.35rem); }
+    .offer-card .price small {
+      font-size: .78rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .offer-card .desc { min-height: 3rem; color: var(--muted); }
+    .offer-card ul { margin-bottom: 1.7rem; }
+    .offer-card li { font-size: .9rem; }
+    .offer-btn { margin-top: auto; text-align: center; }
+    .pricing-note {
+      margin-top: 1.5rem;
+      padding: 1.5rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.025);
+    }
+    .pricing-note p { color: var(--muted); margin: .45rem 0 .8rem; max-width: 75ch; }
+    .text-link { color: var(--violet-text); font-weight: 700; text-decoration: none; }
+    .text-link:hover { text-decoration: underline; }
+    .steps { margin-top: 2.5rem; }
+    .steps li {
+      background: rgba(255,255,255,.025);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 1.4rem 1.2rem 1.4rem 4rem;
+      min-height: 130px;
+    }
+    .steps li::before { left: 1.1rem; top: 1.2rem; }
+    .custom-offer {
+      margin-top: 2.2rem;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.025);
+      border-radius: 18px;
+    }
+    .contact {
+      max-width: 1200px;
+      margin: 2rem auto 3rem;
+      padding: 3.2rem;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background:
+        radial-gradient(ellipse at 100% 0%, rgba(118,87,255,.16), transparent 55%),
+        #12141b;
+    }
+    .contact h2 { margin-bottom: .8rem; }
+    .contact-links { gap: 1.2rem; }
+    .contact-note { color: var(--muted); font-size: .85rem; width: 100%; }
+    footer { border-color: var(--line); }
+    @media (max-width: 800px) {
+      .nav-links { box-shadow: 0 18px 30px rgba(0,0,0,.35); }
+      .hero-content { padding-top: 7rem; }
+      .offer-card.featured { transform: none; }
+    }
+    @media (max-width: 600px) {
+      .hero-content { padding-left: 1.2rem; padding-right: 1.2rem; }
+      .hero-content h1 { font-size: clamp(2.35rem, 12vw, 3.6rem); }
+      .hero-proof { gap: .5rem; font-size: .72rem; }
+      .reel { flex-basis: 165px; }
+      .contact { margin: 1rem; padding: 2rem 1.3rem; }
+      .custom-offer { padding: 1.2rem; }
+    }
+
   </style>
 </head>
 <body>
 
   <nav>
     <div class="nav-inner">
-      <a class="brand" href="#top">ALAN</a>
-      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <a class="brand" href="#top" aria-label="Alan Wideo – strona główna">ALAN <span>WIDEO</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Otwórz menu">Menu</button>
       <div class="nav-links" id="navLinks">
-        <a href="#o-mnie">O mnie</a>
-        <a href="#shortsy">Shortsy</a>
-        <a href="#podcasty">Podcasty</a>
-        <a href="#zdjecia">Zdjęcia</a>
+        <a href="#realizacje">Realizacje</a>
         <a href="#oferta">Oferta</a>
+        <a href="#wspolpraca">Współpraca</a>
+        <a href="#o-mnie">O mnie</a>
         <a href="#kontakt">Kontakt</a>
       </div>
     </div>
@@ -495,38 +669,45 @@
 
   <header id="top">
     <div class="hero-content">
-      <h1>Rolki, które ludzie oglądają do końca</h1>
-      <p>Montaż wideo, podcasty i zdjęcia dla osób prywatnych i firm.</p>
+      <span class="eyebrow">ALAN WIDEO · VIDEO EDITING</span>
+      <h1>Twoje nagrania. <span>Mocny montaż.</span> Więcej możliwości.</h1>
+      <p>Montuję krótkie formy wideo dla firm, marek osobistych i twórców. Reels, TikTok i YouTube Shorts — dopracowane od pierwszego cięcia po finalny dźwięk.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#shortsy">Zobacz realizacje</a>
-        <a class="btn btn-ghost" href="#kontakt">Napisz do mnie</a>
+        <a class="btn btn-primary" href="#realizacje">Zobacz realizacje</a>
+        <a class="btn btn-ghost" href="#kontakt">Porozmawiajmy o współpracy</a>
+      </div>
+      <div class="hero-proof">
+        <span>Reels & Shorts</span><i></i><span>Sound design</span><i></i><span>Color grading</span><i></i><span>Współpraca zdalna</span>
       </div>
     </div>
   </header>
 
   <main>
 
-    <section class="section about" id="o-mnie">
-      <h2>O mnie</h2>
-      <p>Cześć! Mam na imię Alan i od kilku lat zajmuję się filmowaniem, montażem i fotografią.</p>
-      <p>Specjalizuję się w dynamicznych rolkach na Instagram, TikToka i Facebooka: płynny montaż, dobrana muzyka, korekcja kolorów i napisy, które przyciągają uwagę.</p>
-      <p>Stawiam na jakość i terminowość. Pracuję w powiecie ostrołęckim, w Warszawie i okolicach, a zdalnie w całej Polsce.</p>
+    <section class="section about intro-section" id="o-mnie">
+      <p class="kicker">KIM JESTEM</p>
+      <h2>Montaż, który pomaga pokazać Twoją markę z dobrej strony.</h2>
+      <p class="intro-copy">Cześć, jestem Alan. Zajmuję się montażem krótkich form wideo na Instagram, TikTok i YouTube. Pomagam firmom, markom osobistym oraz twórcom zamieniać surowe nagrania w przemyślane, dynamiczne materiały gotowe do publikacji.</p>
+      <p>Dbam o tempo montażu, czytelne napisy, dopasowaną muzykę, sound design i kolorystykę. Możemy zacząć od pojedynczego materiału albo ustalić stałą współpracę miesięczną.</p>
     </section>
 
-    <section class="section" id="shortsy">
-      <h2>Shortsy</h2>
-      <p class="section-lead">Kliknij, żeby obejrzeć na YouTube. Przewiń w bok, żeby zobaczyć więcej.</p>
+    <section class="section" id="realizacje">
+      <p class="kicker">MOJE PRACE</p>
+      <h2>Wybrane realizacje</h2>
+      <p class="section-lead">Zobacz przykłady montażu. Kliknij materiał, aby obejrzeć go na YouTube.</p>
+      <h3 class="subheading">Reels / TikTok / YouTube Shorts</h3>
       <div class="reel-row" id="reelRow"></div>
     </section>
 
-    <section class="section" id="podcasty">
-      <h2>Podcasty</h2>
-      <p class="section-lead">Montaż dłuższych formatów: dźwięk, cięcia i kolory.</p>
+      <h3 class="subheading podcast-heading">Podcasty i dłuższe formaty</h3>
+      <p class="section-lead">Krótkie wycinki i dłuższe materiały — cięcia, dźwięk, napisy i kolor.</p>
       <div class="pod-grid" id="podGrid"></div>
     </section>
 
     <section class="section" id="zdjecia">
-      <h2>Zdjęcia</h2>
+      <p class="kicker">DODATKOWO</p>
+      <h2>Fotografia</h2>
+      <p class="section-lead">Wybrane kadry fotograficzne — dodatkowy zakres usług, ustalany indywidualnie.</p>
       <div class="gallery">
         <!-- Zmień alt na krótki opis zdjęcia, np. "Portret na tle ceglanej ściany" -->
         <img src="alan.png" alt="Zdjęcie z portfolio Alana 1" loading="lazy">
@@ -536,94 +717,89 @@
     </section>
 
     <section class="section" id="oferta">
-      <h2>Oferta</h2>
-      <p class="section-lead">Wybierz pakiet albo napisz, a dobierzemy go do Twojego projektu.</p>
+      <p class="kicker">OFERTA</p>
+      <h2>Stały content bez szukania montażysty do każdej rolki.</h2>
+      <p class="section-lead">Wybierz pakiet na start lub napisz, jeśli potrzebujesz innego zakresu. Ceny dotyczą montażu materiałów dostarczonych przez klienta.</p>
 
       <div class="offers">
         <div class="offer-card">
-          <h3>Pakiet Start</h3>
-          <p class="price">150 zł</p>
+          <p class="plan-label">NA START</p>
+          <h3>Basic</h3>
+          <p class="price">600 zł <small>/ miesiąc</small></p>
+          <p class="desc">5 krótkich materiałów wideo.</p>
           <ul>
-            <li>1 rolka wideo</li>
-            <li>Montaż</li>
-            <li>Korekcja kolorów</li>
-            <li>Muzyka</li>
+            <li>Montaż i uporządkowanie ujęć</li>
+            <li>Podstawowa korekcja kolorów</li>
+            <li>Muzyka i napisy</li>
+            <li>1 runda poprawek</li>
           </ul>
-          <p class="note">Dostawa w 3–5 dni</p>
+          <a class="btn btn-ghost offer-btn" href="mailto:alantyszka.biznes@gmail.com?subject=Zapytanie%20o%20pakiet%20Basic">Zapytaj o pakiet</a>
         </div>
 
         <div class="offer-card featured">
           <span class="badge">Polecany</span>
-          <h3>Pakiet Standard</h3>
-          <p class="price">300 zł</p>
+          <p class="plan-label">REGULARNA PUBLIKACJA</p>
+          <h3>Standard</h3>
+          <p class="price">1100 zł <small>/ miesiąc</small></p>
+          <p class="desc">10 krótkich materiałów wideo.</p>
           <ul>
-            <li>3 rolki</li>
-            <li>Montaż i korekcja kolorów</li>
-            <li>Napisy</li>
-            <li>1 poprawka w cenie</li>
+            <li>Wszystko z pakietu Basic</li>
+            <li>Dopracowane tempo i dynamika</li>
+            <li>Sound design dopasowany do filmu</li>
+            <li>1 runda poprawek do każdego materiału</li>
           </ul>
-          <p class="note">Zadatek 50% przed rozpoczęciem realizacji</p>
+          <a class="btn btn-primary offer-btn" href="mailto:alantyszka.biznes@gmail.com?subject=Zapytanie%20o%20pakiet%20Standard">Wybieram Standard</a>
         </div>
 
         <div class="offer-card">
-          <h3>Pakiet Premium</h3>
-          <p class="price">500 zł</p>
+          <p class="plan-label">WIĘKSZA SKALA</p>
+          <h3>Pro</h3>
+          <p class="price">2100 zł <small>/ miesiąc</small></p>
+          <p class="desc">20 krótkich materiałów wideo.</p>
           <ul>
-            <li>5 rolek</li>
-            <li>Montaż premium</li>
-            <li>Color grading</li>
-            <li>Napisy</li>
-            <li>Sound design</li>
-            <li>2 poprawki</li>
+            <li>Wszystko z pakietu Standard</li>
+            <li>Ustalony harmonogram realizacji</li>
+            <li>Spójny styl montażu</li>
+            <li>Priorytetowe planowanie pracy</li>
           </ul>
-          <p class="note">Zadatek 50% przed rozpoczęciem realizacji</p>
+          <a class="btn btn-ghost offer-btn" href="mailto:alantyszka.biznes@gmail.com?subject=Zapytanie%20o%20pakiet%20Pro">Zapytaj o pakiet</a>
         </div>
       </div>
 
-      <details class="more">
-        <summary>Pakiety na większe projekty i stałą współpracę</summary>
-        <div class="offers">
-          <div class="offer-card">
-            <h3>Pakiet Elite</h3>
-            <p class="price">950 zł</p>
-            <p class="desc">10 rolek: gotowy content do codziennej publikacji.</p>
-            <p class="note">Zadatek 50%</p>
-          </div>
-
-          <div class="offer-card">
-            <h3>Pakiet Creator</h3>
-            <p class="price">1800 zł</p>
-            <p class="desc">20 rolek miesięcznie: stała współpraca, priorytetowa realizacja i nielimitowane drobne poprawki.</p>
-            <p class="note">Zadatek 50%</p>
-          </div>
-
-          <div class="offer-card">
-            <h3>Pakiet Business Pro</h3>
-            <p class="price">3000 zł</p>
-            <p class="desc">30 rolek, montaż 2 podcastów i zdjęcia produktowe: kompleksowa obsługa marki.</p>
-            <p class="note">Stała współpraca, zadatek 50%</p>
-          </div>
-        </div>
-      </details>
-
-      <div class="custom-offer">
-        <p><strong>Pakiet Private:</strong> w pełni indywidualny, dopasowany do Twojego projektu. Wycena indywidualna, 50% zadatku przed rozpoczęciem realizacji.</p>
-        <a class="btn btn-ghost" href="mailto:alantyszka.biznes@gmail.com?subject=Wycena%20indywidualna">Zapytaj o wycenę</a>
+      <div class="pricing-note">
+        <strong>Potrzebujesz innego zakresu?</strong>
+        <p>Podcasty, reklamy, pojedyncze rolki lub większe pakiety wyceniam indywidualnie. Przed rozpoczęciem ustalamy długość materiałów źródłowych, styl montażu, termin i liczbę poprawek.</p>
+        <a class="text-link" href="mailto:alantyszka.biznes@gmail.com?subject=Indywidualna%20wycena">Poproś o indywidualną wycenę →</a>
       </div>
+    </section>
 
+    <section class="section" id="wspolpraca">
+      <p class="kicker">PROSTY PROCES</p>
+      <h2>Jak wygląda współpraca?</h2>
+      <p class="section-lead">Od pierwszej wiadomości do gotowego materiału — bez niejasności i zgadywania.</p>
       <ol class="steps">
-        <li><strong>Napisz do mnie</strong>Opisz, co chcesz nagrać lub zmontować i gdzie ma być opublikowane.</li>
-        <li><strong>Ustalamy zakres i zadatek</strong>Wybieramy pakiet i termin. Zadatek 50% wpłacasz przed startem.</li>
-        <li><strong>Odbierasz gotowy materiał</strong>Dostajesz film i poprawki zgodnie z wybranym pakietem.</li>
+        <li><strong>Rozmawiamy</strong>Opowiadasz mi o swojej marce, odbiorcach i rodzaju filmów, których potrzebujesz.</li>
+        <li><strong>Ustalamy zakres</strong>Dobieramy pakiet, styl, terminy, sposób przekazywania plików i zasady poprawek.</li>
+        <li><strong>Montuję materiały</strong>Przesyłasz nagrania, a ja przygotowuję gotowe filmy zgodnie z ustaleniami.</li>
+        <li><strong>Odbierasz gotowe wideo</strong>Dostajesz pliki przygotowane do publikacji na wybranych platformach.</li>
       </ol>
+      <div class="custom-offer">
+        <div>
+          <strong>Masz pytania przed startem?</strong>
+          <p>Napisz kilka zdań o swoim projekcie. Wrócę z informacją, jaki zakres współpracy będzie odpowiedni.</p>
+        </div>
+        <a class="btn btn-primary" href="#kontakt">Porozmawiajmy</a>
+      </div>
     </section>
 
     <section class="section contact" id="kontakt">
-      <h2>Kontakt</h2>
-      <p>Napisz, co chcesz zrobić, a wrócę z propozycją pakietu i terminem.</p>
+      <p class="kicker">KONTAKT</p>
+      <h2>Masz nagrania? Zajmę się montażem.</h2>
+      <p>Napisz, czego potrzebujesz, ile materiałów planujesz publikować i jaki styl Ci się podoba. Wrócę z propozycją zakresu oraz wyceną.</p>
       <div class="contact-links">
-        <a class="btn btn-primary" href="mailto:alantyszka.biznes@gmail.com?subject=Zapytanie%20o%20wideo">Napisz maila</a>
+        <a class="btn btn-primary" href="mailto:alantyszka.biznes@gmail.com?subject=Zapytanie%20o%20wspolprace">Napisz o współpracy</a>
         <a class="mail-text" href="mailto:alantyszka.biznes@gmail.com">alantyszka.biznes@gmail.com</a>
+        <span class="contact-note">Ostrołęka i okolice · współpraca zdalna w całej Polsce</span>
         <!-- Instagram: odkomentuj i wstaw swój link
         <a class="btn btn-ghost" href="https://www.instagram.com/TWOJ_PROFIL" target="_blank" rel="noopener">Instagram</a>
         -->
@@ -712,6 +888,7 @@
     });
 
     document.getElementById("year").textContent = new Date().getFullYear();
+    toggle.addEventListener("click", function () { toggle.setAttribute("aria-label", links.classList.contains("open") ? "Zamknij menu" : "Otwórz menu"); });
   </script>
 </body>
 </html>
